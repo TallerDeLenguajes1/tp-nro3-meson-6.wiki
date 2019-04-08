@@ -32,7 +32,7 @@ que defiende.
 
 Resultado del enfrentamiento
 
-● máximo daño provocable: 50000.
+● Máximo daño provocable: 50000.
 
 ● Daño provocado: Valor de Ataque*Efectividad de Disparo - Poder de Defensa
 todo eso dividido por el máximo daño provocado (50000) y a todo eso lo
